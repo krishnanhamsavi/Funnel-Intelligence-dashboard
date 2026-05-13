@@ -1,0 +1,8 @@
+stage,users,step_conversion,overall_conversion,drop_off
+visit,50000,1.0,1.0,0
+product_view,46258,0.9252,0.9252,3742
+add_to_cart,24192,0.523,0.4838,22066
+checkout_start,17142,0.7086,0.3428,7050
+payment_info,13483,0.7865,0.2697,3659
+purchase,11184,0.8295,0.2237,2299
+repeat_purchase,3217,0.2876,0.0643,7967
