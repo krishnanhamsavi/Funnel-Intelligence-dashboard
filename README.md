@@ -3,6 +3,8 @@
 A multi stage e-commerce conversion funnel analyzer with statistical testing,
 machine learning predictions, and an interactive dashboard.
 
+**🔗 Live app:** https://funnel-intelligence-dashboard-3zprrdt2jzmbktkzln2swk.streamlit.app/
+
 ## What this project does
 
 It models the customer journey across 7 stages:
