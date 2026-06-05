@@ -1,10 +1,8 @@
 # Funnel Intelligence
 
-> A multi-stage e-commerce conversion funnel analyzer — statistical testing, machine-learning prediction, and an interactive dashboard, end to end.
+A multi-stage e-commerce conversion funnel analyzer — statistical testing, machine-learning prediction, and an interactive dashboard, end to end.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://funnel-intelligence-dashboard-3zprrdt2jzmbktkzln2swk.streamlit.app/)
-![Python](https://img.shields.io/badge/python-3.10%2B-blue)
-![Built with](https://img.shields.io/badge/built%20with-Streamlit%20%C2%B7%20DuckDB%20%C2%B7%20XGBoost-black)
+
 
 **Live app →** https://funnel-intelligence-dashboard-3zprrdt2jzmbktkzln2swk.streamlit.app/
 
